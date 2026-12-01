@@ -174,7 +174,4 @@ git clone https://github.com/<your-username>/<your-repo-name>.git
 
 ## Author
 
-**Your Name**
-[LinkedIn](https://www.linkedin.com/) | [GitHub](https://github.com/)
-
-> Add screenshots of your dashboard in a `/images` folder and embed them here with `![Dashboard](images/dashboard.png)` to make the repository stand out.
+**Dheeraj P S**
